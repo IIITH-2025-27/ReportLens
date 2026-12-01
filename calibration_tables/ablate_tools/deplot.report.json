@@ -1,0 +1,27 @@
+{
+ "tool_error": {
+  "bar": {
+   "deplot": 0.0022747247066122
+  },
+  "*": {
+   "deplot": 0.0024087619580485083
+  },
+  "grouped_bar": {
+   "deplot": 0.0029999999999999714
+  },
+  "line": {
+   "deplot": 0.002324380165289344
+  }
+ },
+ "tool_success": {
+  "deplot": 0.6679209783631233
+ },
+ "correlation": {
+  "pairs": {},
+  "mean_corr": NaN,
+  "effective_tools": NaN
+ },
+ "n_points": 1063,
+ "n_items": 1063,
+ "groups": {}
+}

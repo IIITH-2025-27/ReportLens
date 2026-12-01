@@ -10,8 +10,6 @@ __pycache__/
 # Left out: the fine-tuning pool (90 MB, regenerate with configs/exp/ft_pool.yaml), the rejected calib_grouped split,
 # run folders (results/ holds their exports), the LoRA weights and smoke-test data.
 data/*
-!data/splits/
-!data/local/
 data/local/generated/ft_pool/
 data/local/generated/calib_grouped/
 data/local/work/ft_pool/

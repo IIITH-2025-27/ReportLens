@@ -1,0 +1,110 @@
+{
+ "situations": {
+  "bar|easy": {
+   "ocr_pixel": {
+    "n": 41,
+    "n_figures": 8,
+    "success": 0.9512195121951219,
+    "median_error": 0.0008207769559930838,
+    "p90_error": 0.0017609285102285542,
+    "big_error": 0.0,
+    "top_failures": {
+     "occluded_by_legend": 2
+    },
+    "success_on_tick": 0.9310344827586207,
+    "success_off_tick": 1.0
+   }
+  },
+  "*": {
+   "ocr_pixel": {
+    "n": 1063,
+    "n_figures": 51,
+    "success": 0.5032925682031985,
+    "median_error": 0.0014974982130091519,
+    "p90_error": 0.004859627373075193,
+    "big_error": 0.009345794392523364,
+    "top_failures": {
+     "series_not_found": 233,
+     "y_fit_failed": 119,
+     "two_lines_at_x": 66
+    },
+    "success_on_tick": 0.7258064516129032,
+    "success_off_tick": 0.33678756476683935
+   }
+  },
+  "bar|hard": {
+   "ocr_pixel": {
+    "n": 228,
+    "n_figures": 19,
+    "success": 0.6140350877192983,
+    "median_error": 0.001595551970728116,
+    "p90_error": 0.005902960517058376,
+    "big_error": 0.007142857142857143,
+    "top_failures": {
+     "series_not_found": 26,
+     "y_fit_failed": 20,
+     "legend_not_found": 16
+    },
+    "success_on_tick": 0.7565217391304347,
+    "success_off_tick": 0.5698924731182796
+   }
+  },
+  "line|hard": {
+   "ocr_pixel": {
+    "n": 749,
+    "n_figures": 20,
+    "success": 0.4165554072096128,
+    "median_error": 0.001621674315895427,
+    "p90_error": 0.004519998970068378,
+    "big_error": 0.01282051282051282,
+    "top_failures": {
+     "series_not_found": 207,
+     "y_fit_failed": 99,
+     "two_lines_at_x": 66
+    },
+    "success_on_tick": 0.6711590296495957,
+    "success_off_tick": 0.22580645161290322
+   }
+  },
+  "line|easy": {
+   "ocr_pixel": {
+    "n": 45,
+    "n_figures": 4,
+    "success": 0.9777777777777777,
+    "median_error": 0.0010569566143606773,
+    "p90_error": 0.0022672745456102047,
+    "big_error": 0.0,
+    "top_failures": {
+     "occluded_by_legend": 1
+    },
+    "success_on_tick": 0.9767441860465116,
+    "success_off_tick": null
+   }
+  }
+ },
+ "cost": {
+  "ocr_pixel": {
+   "seconds_per_read": 0.000897541998710949,
+   "seconds_per_figure": 0.037823247996129794
+  }
+ },
+ "error_correlation": {},
+ "pairs": {},
+ "failure_scope": {
+  "ocr_pixel": {
+   "series_not_found": "series",
+   "occluded_by_legend": "point",
+   "legend_not_found": "figure",
+   "two_lines_at_x": "point",
+   "line_not_continuous": "point",
+   "y_fit_failed": "figure",
+   "x_not_found": "point",
+   "colour_ambiguous": "series",
+   "line_not_found_at_x": "point"
+  }
+ },
+ "settings": {
+  "big_error": 0.05,
+  "agree": 0.03
+ }
+}

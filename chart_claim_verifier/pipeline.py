@@ -86,13 +86,13 @@ class Context:
         return self._server
 
     def needs_llm(self, tools: list[str], parser: str, policy: str) -> bool:
-        return parser == "llm" or policy == "llm" or any(t in ("vlm_table", "vlm_crop") for t in tools)
+        return parser == "llm" or policy == "llm" or any(t.split("@")[0] in ("vlm_table", "vlm_crop") for t in tools)
 
     def tools(self, names: list[str] | None = None):
         names = names or self.cfg["tools"]["enabled"]
         from .tools import base as tool_base           # v4: strict name matching in every tool (retrieval.strict_names)
         tool_base.STRICT_NAMES = bool(self.cfg["retrieval"].get("strict_names", False))
-        llm = self.llm if any(n in ("vlm_table", "vlm_crop") for n in names) else None
+        llm = self.llm if any(n.split("@")[0] in ("vlm_table", "vlm_crop") for n in names) else None
         llm2 = self.llm2 if any(n.startswith("vlm2_") for n in names) else None
         return build_tools(names, self.cache, llm=llm, truth=self.truth,
                            deplot_model=self.cfg["models"].get("deplot", "google/deplot"), offline=self.offline,
@@ -154,6 +154,7 @@ def calibrate(ctx: Context, split: str | None = None, name: str | None = None) -
     }
     table = fit_table(items, d["eps"], d["min_group_size"], order=order, seed=cfg["seed"],
                       min_group_charts=d.get("min_group_charts", 0),
+                      min_k=(cfg.get("calibration") or {}).get("min_k", 2),
                       meta={"tools": names, "tool_error": extras["tool_error"],
                             "tool_costs": {n: t.cost for n, t in tools.items()},
                             "models": cfg["models"]})

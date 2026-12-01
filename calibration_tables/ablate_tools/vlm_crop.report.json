@@ -1,0 +1,27 @@
+{
+ "tool_error": {
+  "bar": {
+   "vlm_crop": 0.005090866074465536
+  },
+  "*": {
+   "vlm_crop": 0.01628222523744913
+  },
+  "grouped_bar": {
+   "vlm_crop": 0.007000000000000029
+  },
+  "line": {
+   "vlm_crop": 0.02404350234645415
+  }
+ },
+ "tool_success": {
+  "vlm_crop": 1.0
+ },
+ "correlation": {
+  "pairs": {},
+  "mean_corr": NaN,
+  "effective_tools": NaN
+ },
+ "n_points": 1063,
+ "n_items": 1063,
+ "groups": {}
+}

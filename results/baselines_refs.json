@@ -1,0 +1,72 @@
+{
+ "B6": {
+  "wrong_flag_rate": 0.2542372881355932,
+  "coverage": 1.0,
+  "accuracy_when_decided": 0.775609756097561,
+  "missed_errors": 0.15384615384615385,
+  "detection_limit_delta50": 0.02,
+  "catch_rate_by_delta": {
+   "0.02": 0.8,
+   "0.05": 0.7647058823529411,
+   "0.1": 0.9090909090909091,
+   "0.2": 0.8823529411764706,
+   "0.5": 0.8461538461538461
+  },
+  "n_flagged": 118,
+  "model_minutes": 7.4
+ },
+ "B6q": {
+  "wrong_flag_rate": 0.30952380952380953,
+  "coverage": 1.0,
+  "accuracy_when_decided": 0.7268292682926829,
+  "missed_errors": 0.16346153846153846,
+  "detection_limit_delta50": 0.02,
+  "catch_rate_by_delta": {
+   "0.02": 0.7333333333333333,
+   "0.05": 0.7647058823529411,
+   "0.1": 0.8636363636363636,
+   "0.2": 0.8823529411764706,
+   "0.5": 0.8846153846153846
+  },
+  "n_flagged": 126,
+  "model_minutes": 7.5
+ },
+ "B8": {
+  "wrong_flag_rate": 0.06944444444444445,
+  "coverage": 1.0,
+  "accuracy_when_decided": 0.7951219512195122,
+  "missed_errors": 0.3557692307692308,
+  "detection_limit_delta50": 0.1,
+  "catch_rate_by_delta": {
+   "0.02": 0.3333333333333333,
+   "0.05": 0.35294117647058826,
+   "0.1": 0.5909090909090909,
+   "0.2": 0.8235294117647058,
+   "0.5": 0.9615384615384616
+  },
+  "n_flagged": 72,
+  "model_minutes": 63.4
+ },
+ "B7": {
+  "wrong_flag_rate": 0.14035087719298245,
+  "coverage": 0.9365853658536586,
+  "accuracy_when_decided": 0.9114583333333334,
+  "missed_errors": 0.009615384615384616,
+  "detection_limit_delta50": 0.02,
+  "catch_rate_by_delta": {
+   "0.02": 0.8,
+   "0.05": 1.0,
+   "0.1": 1.0,
+   "0.2": 1.0,
+   "0.5": 0.9230769230769231
+  },
+  "n_flagged": 114,
+  "model_minutes": 55.5,
+  "calls_by_tool": {
+   "vlm_crop@s1": 249,
+   "vlm_crop@s2": 249,
+   "vlm_crop@s3": 249,
+   "vlm_crop@s4": 249
+  }
+ }
+}
