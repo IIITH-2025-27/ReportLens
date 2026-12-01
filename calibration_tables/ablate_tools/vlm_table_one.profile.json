@@ -1,0 +1,96 @@
+{
+ "situations": {
+  "bar|easy": {
+   "vlm_table": {
+    "n": 41,
+    "n_figures": 8,
+    "success": 1.0,
+    "median_error": 0.0040000000000000565,
+    "p90_error": 0.009000000000000057,
+    "big_error": 0.0,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": 1.0
+   }
+  },
+  "*": {
+   "vlm_table": {
+    "n": 1063,
+    "n_figures": 51,
+    "success": 0.6622765757290687,
+    "median_error": 0.014000000000000058,
+    "p90_error": 0.1733770956316415,
+    "big_error": 0.2599431818181818,
+    "top_failures": {
+     "x_not_found": 261,
+     "series_not_found": 98
+    },
+    "success_on_tick": 0.9498207885304659,
+    "success_off_tick": 0.3082901554404145
+   }
+  },
+  "bar|hard": {
+   "vlm_table": {
+    "n": 228,
+    "n_figures": 19,
+    "success": 0.9342105263157895,
+    "median_error": 0.011276782358100559,
+    "p90_error": 0.09660000000000005,
+    "big_error": 0.215962441314554,
+    "top_failures": {
+     "series_not_found": 9,
+     "x_not_found": 6
+    },
+    "success_on_tick": 1.0,
+    "success_off_tick": 0.8817204301075269
+   }
+  },
+  "line|hard": {
+   "vlm_table": {
+    "n": 749,
+    "n_figures": 20,
+    "success": 0.540720961281709,
+    "median_error": 0.02398656752218757,
+    "p90_error": 0.22407175197611062,
+    "big_error": 0.3358024691358025,
+    "top_failures": {
+     "x_not_found": 255,
+     "series_not_found": 89
+    },
+    "success_on_tick": 0.9245283018867925,
+    "success_off_tick": 0.08243727598566308
+   }
+  },
+  "line|easy": {
+   "vlm_table": {
+    "n": 45,
+    "n_figures": 4,
+    "success": 1.0,
+    "median_error": 0.00620842572062075,
+    "p90_error": 0.015521064301552014,
+    "big_error": 0.022222222222222223,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": null
+   }
+  }
+ },
+ "cost": {
+  "vlm_table": {
+   "seconds_per_read": 7.417002052534372e-06,
+   "seconds_per_figure": 16.59563570899627
+  }
+ },
+ "error_correlation": {},
+ "pairs": {},
+ "failure_scope": {
+  "vlm_table": {
+   "x_not_found": "point",
+   "series_not_found": "series"
+  }
+ },
+ "settings": {
+  "big_error": 0.05,
+  "agree": 0.03
+ }
+}

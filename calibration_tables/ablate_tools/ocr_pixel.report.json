@@ -1,0 +1,27 @@
+{
+ "tool_error": {
+  "bar": {
+   "ocr_pixel": 0.0017588077628437708
+  },
+  "*": {
+   "ocr_pixel": 0.0014974982130091519
+  },
+  "grouped_bar": {
+   "ocr_pixel": 0.0013516890880923426
+  },
+  "line": {
+   "ocr_pixel": 0.0015509298642430356
+  }
+ },
+ "tool_success": {
+  "ocr_pixel": 0.5032925682031985
+ },
+ "correlation": {
+  "pairs": {},
+  "mean_corr": NaN,
+  "effective_tools": NaN
+ },
+ "n_points": 1063,
+ "n_items": 1063,
+ "groups": {}
+}

@@ -1,0 +1,84 @@
+{
+ "situations": {
+  "bar|easy": {
+   "vlm_crop": {
+    "n": 41,
+    "n_figures": 8,
+    "success": 1.0,
+    "median_error": 0.005169828878664117,
+    "p90_error": 0.014000000000000058,
+    "big_error": 0.0,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": 1.0
+   }
+  },
+  "*": {
+   "vlm_crop": {
+    "n": 1063,
+    "n_figures": 51,
+    "success": 1.0,
+    "median_error": 0.01628222523744913,
+    "p90_error": 0.13921294562076533,
+    "big_error": 0.25117591721542804,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": 1.0
+   }
+  },
+  "bar|hard": {
+   "vlm_crop": {
+    "n": 228,
+    "n_figures": 19,
+    "success": 1.0,
+    "median_error": 0.007000000000000029,
+    "p90_error": 0.0289,
+    "big_error": 0.06578947368421052,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": 1.0
+   }
+  },
+  "line|hard": {
+   "vlm_crop": {
+    "n": 749,
+    "n_figures": 20,
+    "success": 1.0,
+    "median_error": 0.02607799138819815,
+    "p90_error": 0.1798880082761398,
+    "big_error": 0.33511348464619495,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": 1.0
+   }
+  },
+  "line|easy": {
+   "vlm_crop": {
+    "n": 45,
+    "n_figures": 4,
+    "success": 1.0,
+    "median_error": 0.00897867564534244,
+    "p90_error": 0.026506254961539463,
+    "big_error": 0.022222222222222223,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": null
+   }
+  }
+ },
+ "cost": {
+  "vlm_crop": {
+   "seconds_per_read": 4.120839916999103,
+   "seconds_per_figure": 52.771873915007745
+  }
+ },
+ "error_correlation": {},
+ "pairs": {},
+ "failure_scope": {
+  "vlm_crop": {}
+ },
+ "settings": {
+  "big_error": 0.05,
+  "agree": 0.03
+ }
+}

@@ -43,7 +43,8 @@ def _subset(tools: list[str], k: int, order: list[str] | None, rng: random.Rando
 
 def fit_table(items: list[CalibrationItem], eps: float, min_group_size: int = 200,
               order: list[str] | None = None, max_k: int = 4, seed: int = 0,
-              meta: dict | None = None, min_group_charts: int = 0) -> CalibrationTable:
+              meta: dict | None = None, min_group_charts: int = 0, min_k: int = 2) -> CalibrationTable:
+    """min_k: smallest number of readings with a group (2 by default; 1 only for the single-tool ablation)."""
     rng = random.Random(seed)
     groups: dict[str, list[float]] = {}
     charts: dict[str, set] = {}
@@ -54,7 +55,7 @@ def fit_table(items: list[CalibrationItem], eps: float, min_group_size: int = 20
 
     for it in items:
         tools = list(it.tool_values)
-        for k in range(2, min(max_k, len(tools)) + 1):
+        for k in range(min_k, min(max_k, len(tools)) + 1):
             chosen = _subset(tools, k, order, rng)
             r = ratio(it.truth, [it.tool_values[t] for t in chosen], eps * it.span)
             # Store at every pooling level so lookups can fall back.
@@ -62,7 +63,7 @@ def fit_table(items: list[CalibrationItem], eps: float, min_group_size: int = 20
                         group_key("*", "*", k), "*|*|*"}:
                 add(key, r, it.figure_id)
         # U14: one ratio per item for EVERY set of tools that answered, so the margin fits the pair the planner uses
-        for k in range(2, min(max_k, len(tools)) + 1):
+        for k in range(min_k, min(max_k, len(tools)) + 1):
             for sub in itertools.combinations(sorted(tools), k):
                 r = ratio(it.truth, [it.tool_values[t] for t in sub], eps * it.span)
                 for key in (tools_key(it.chart_type, it.claim_type, sub), tools_key(it.chart_type, "*", sub),

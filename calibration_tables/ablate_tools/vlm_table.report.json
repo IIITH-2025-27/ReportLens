@@ -1,0 +1,27 @@
+{
+ "tool_error": {
+  "bar": {
+   "vlm_table": 0.007000000000000029
+  },
+  "*": {
+   "vlm_table": 0.014000000000000058
+  },
+  "grouped_bar": {
+   "vlm_table": 0.01
+  },
+  "line": {
+   "vlm_table": 0.019056159623360547
+  }
+ },
+ "tool_success": {
+  "vlm_table": 0.6622765757290687
+ },
+ "correlation": {
+  "pairs": {},
+  "mean_corr": NaN,
+  "effective_tools": NaN
+ },
+ "n_points": 1063,
+ "n_items": 1063,
+ "groups": {}
+}

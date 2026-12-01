@@ -1,0 +1,209 @@
+{
+ "situations": {
+  "bar|easy": {
+   "deplot": {
+    "n": 41,
+    "n_figures": 8,
+    "success": 1.0,
+    "median_error": 0.0011656370206318749,
+    "p90_error": 0.003321667951835829,
+    "big_error": 0.0,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": 1.0
+   },
+   "vlm_crop": {
+    "n": 41,
+    "n_figures": 8,
+    "success": 1.0,
+    "median_error": 0.005169828878664117,
+    "p90_error": 0.014000000000000058,
+    "big_error": 0.0,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": 1.0
+   }
+  },
+  "*": {
+   "deplot": {
+    "n": 1063,
+    "n_figures": 51,
+    "success": 0.6679209783631233,
+    "median_error": 0.0024087619580485083,
+    "p90_error": 0.009036071802213594,
+    "big_error": 0.04647887323943662,
+    "top_failures": {
+     "x_not_found": 273,
+     "series_not_found": 80
+    },
+    "success_on_tick": 0.9551971326164874,
+    "success_off_tick": 0.3160621761658031
+   },
+   "vlm_crop": {
+    "n": 1063,
+    "n_figures": 51,
+    "success": 1.0,
+    "median_error": 0.01628222523744913,
+    "p90_error": 0.13921294562076533,
+    "big_error": 0.25117591721542804,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": 1.0
+   }
+  },
+  "bar|hard": {
+   "deplot": {
+    "n": 228,
+    "n_figures": 19,
+    "success": 0.9385964912280702,
+    "median_error": 0.0030000000000000426,
+    "p90_error": 0.0077600000000001106,
+    "big_error": 0.028037383177570093,
+    "top_failures": {
+     "series_not_found": 9,
+     "x_not_found": 5
+    },
+    "success_on_tick": 1.0,
+    "success_off_tick": 0.8924731182795699
+   },
+   "vlm_crop": {
+    "n": 228,
+    "n_figures": 19,
+    "success": 1.0,
+    "median_error": 0.007000000000000029,
+    "p90_error": 0.0289,
+    "big_error": 0.06578947368421052,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": 1.0
+   }
+  },
+  "line|hard": {
+   "deplot": {
+    "n": 749,
+    "n_figures": 20,
+    "success": 0.5473965287049399,
+    "median_error": 0.002324380165289344,
+    "p90_error": 0.017129171040376225,
+    "big_error": 0.06585365853658537,
+    "top_failures": {
+     "x_not_found": 268,
+     "series_not_found": 71
+    },
+    "success_on_tick": 0.9326145552560647,
+    "success_off_tick": 0.08960573476702509
+   },
+   "vlm_crop": {
+    "n": 749,
+    "n_figures": 20,
+    "success": 1.0,
+    "median_error": 0.02607799138819815,
+    "p90_error": 0.1798880082761398,
+    "big_error": 0.33511348464619495,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": 1.0
+   }
+  },
+  "line|easy": {
+   "deplot": {
+    "n": 45,
+    "n_figures": 4,
+    "success": 1.0,
+    "median_error": 0.002244668911335769,
+    "p90_error": 0.004467438613779926,
+    "big_error": 0.0,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": null
+   },
+   "vlm_crop": {
+    "n": 45,
+    "n_figures": 4,
+    "success": 1.0,
+    "median_error": 0.00897867564534244,
+    "p90_error": 0.026506254961539463,
+    "big_error": 0.022222222222222223,
+    "top_failures": {},
+    "success_on_tick": 1.0,
+    "success_off_tick": null
+   }
+  }
+ },
+ "cost": {
+  "deplot": {
+   "seconds_per_read": 2.1540996385738254e-05,
+   "seconds_per_figure": 8.882352625994827
+  },
+  "vlm_crop": {
+   "seconds_per_read": 4.120839916999103,
+   "seconds_per_figure": 52.771873915007745
+  }
+ },
+ "error_correlation": {
+  "deplot~vlm_crop": 0.1751985382046236
+ },
+ "pairs": {
+  "*": {
+   "deplot~vlm_crop": {
+    "both": 710,
+    "agree": 548,
+    "agree_wrong": 3,
+    "wrong_when_agree": 0.005474452554744526,
+    "figures": 51,
+    "figures_wrong": 3
+   }
+  },
+  "bar|easy": {
+   "deplot~vlm_crop": {
+    "both": 41,
+    "agree": 41,
+    "agree_wrong": 0,
+    "wrong_when_agree": 0.0,
+    "figures": 8,
+    "figures_wrong": 0
+   }
+  },
+  "bar|hard": {
+   "deplot~vlm_crop": {
+    "both": 214,
+    "agree": 188,
+    "agree_wrong": 0,
+    "wrong_when_agree": 0.0,
+    "figures": 19,
+    "figures_wrong": 0
+   }
+  },
+  "line|easy": {
+   "deplot~vlm_crop": {
+    "both": 45,
+    "agree": 42,
+    "agree_wrong": 0,
+    "wrong_when_agree": 0.0,
+    "figures": 4,
+    "figures_wrong": 0
+   }
+  },
+  "line|hard": {
+   "deplot~vlm_crop": {
+    "both": 410,
+    "agree": 277,
+    "agree_wrong": 3,
+    "wrong_when_agree": 0.010830324909747292,
+    "figures": 20,
+    "figures_wrong": 3
+   }
+  }
+ },
+ "failure_scope": {
+  "deplot": {
+   "x_not_found": "point",
+   "series_not_found": "series"
+  },
+  "vlm_crop": {}
+ },
+ "settings": {
+  "big_error": 0.05,
+  "agree": 0.03
+ }
+}

@@ -42,10 +42,13 @@ class VlmTableTool(TableTool):
     cost = 4.0
     kind = "neural"
 
-    def __init__(self, llm: LLM, cache=None):
+    def __init__(self, llm: LLM, cache=None, temperature: float = 0.0, name: str = "vlm_table"):
         super().__init__(cache)
-        self.llm = llm
+        self.llm, self.temperature, self.name = llm, temperature, name   # "vlm_table@s2" = sample 2 (baseline B7)
         self.version = f"v1:{llm.name}"       # LoRA vs base -> different cache entries
+        if temperature:                       # samples get their own entries; the greedy tool keeps its old keys
+            self.version += f":t{temperature}:{name}"
 
     def extract_table(self, fig: Figure) -> Table:
-        return parse_table(self.llm.generate(PROMPT, [fig.image_path], max_new_tokens=768, adapter=True)[0])
+        return parse_table(self.llm.generate(PROMPT, [fig.image_path], temperature=self.temperature,
+                                             max_new_tokens=768, adapter=True)[0])

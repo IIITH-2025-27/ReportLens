@@ -21,6 +21,9 @@ def build_tools(names: list[str], cache: ReadingCache | None = None, llm=None,
         elif n.startswith("vlm_crop@s"):            # E4: K samples of one model at T > 0
             from .vlm_crop import VlmCropTool
             tools[n] = VlmCropTool(_need(llm, n), cache, temperature=0.7, name=n)
+        elif n.startswith("vlm_table@s"):           # B7 (self-ensembling, Berkane et al.): K table samples at T > 0
+            from .vlm_table import VlmTableTool
+            tools[n] = VlmTableTool(_need(llm, n), cache, temperature=0.7, name=n)
         elif n.startswith("sim_vlm_crop@s"):
             tools[n] = SimSampleTool(n, _need(truth, n), cache)
         elif n == "ocr_pixel":
